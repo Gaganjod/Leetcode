@@ -1,15 +1,29 @@
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
-        unordered_map<int,int>mp;
-        for(int num:nums){
-            mp[num]++;
+        int n=nums.size();
+        int elem;
+        int count=0;
+
+        for(int i=0;i<n;i++){
+            if(count==0){
+                count=1;
+                elem=nums[i];
+            }else if(elem==nums[i]){
+                count++;
+            }else{
+                count--;
+            }
         }
 
-        for (auto it:mp){
-            if(it.second>nums.size()/2){
-                return it.first;
+        int count1;
+        for(int i=0;i<n;i++){
+            if(elem==nums[i]){
+                count1++;
             }
+        }
+        if(count1>n/2){
+            return elem;
         }
         return -1;
     }
