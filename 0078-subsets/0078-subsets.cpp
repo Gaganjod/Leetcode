@@ -1,7 +1,7 @@
 class Solution {
 public:
     void set(vector<int>& nums, vector<vector<int>>& allSubsets,
-             vector<int> ans, int i) {
+             vector<int>&ans, int i) {
         if (i == nums.size()) {
             allSubsets.push_back({ans});
             return;
