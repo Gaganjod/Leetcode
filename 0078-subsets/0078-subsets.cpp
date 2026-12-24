@@ -1,31 +1,24 @@
-
 class Solution {
 public:
-    void printSubsets(vector<int>& arr, vector<int>& ans,
-                      vector<vector<int>>& result, int i) {
 
-        if (i == arr.size()) {
-            result.push_back(ans);
+    void set(vector<int>&nums,vector<vector<int>>&allSubsets,vector<int>ans,int i){
+        if(i==nums.size()){
+            allSubsets.push_back({ans});
             return;
         }
+        ans.push_back(nums[i]);
+        set(nums,allSubsets,ans,i+1);
 
-        // Include
-        ans.push_back(arr[i]);
-        printSubsets(arr, ans, result, i + 1);
-
-        // Backtrack
         ans.pop_back();
+        set(nums,allSubsets,ans,i+1);
 
-        // Exclude
-        printSubsets(arr, ans, result, i + 1);
     }
-
     vector<vector<int>> subsets(vector<int>& nums) {
-        vector<vector<int>> result;
-        vector<int> ans;
+        vector<vector<int>>allSubsets;
+        vector<int>ans;
+        int i;
+        set(nums,allSubsets,ans,0);
+        return allSubsets;
 
-        printSubsets(nums, ans, result, 0);
-
-        return result;
     }
 };
