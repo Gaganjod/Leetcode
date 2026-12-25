@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Gaganjod/Leetcode/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/Gaganjod/Leetcode/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/Gaganjod/Leetcode/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/Gaganjod/Leetcode/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/Gaganjod/Leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Gaganjod/Leetcode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Gaganjod/Leetcode/tree/master/0877-stone-game) |
@@ -345,4 +346,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Gaganjod/Leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Gaganjod/Leetcode/tree/master/0229-majority-element-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Gaganjod/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
