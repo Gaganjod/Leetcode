@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Gaganjod/Leetcode/tree/master/0344-reverse-string) |
 | [0402-remove-k-digits](https://github.com/Gaganjod/Leetcode/tree/master/0402-remove-k-digits) |
 | [0796-rotate-string](https://github.com/Gaganjod/Leetcode/tree/master/0796-rotate-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Gaganjod/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Gaganjod/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Gaganjod/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Gaganjod/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Gaganjod/Leetcode/tree/master/0229-majority-element-ii) |
 | [0496-next-greater-element-i](https://github.com/Gaganjod/Leetcode/tree/master/0496-next-greater-element-i) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Gaganjod/Leetcode/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Gaganjod/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Gaganjod/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Gaganjod/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Gaganjod/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
